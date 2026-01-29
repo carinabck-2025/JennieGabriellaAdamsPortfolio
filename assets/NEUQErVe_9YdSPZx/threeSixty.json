@@ -1,0 +1,248 @@
+{
+  "version": "3.65.28121.0",
+  "course_id": "Interactive_Services_360_Template_Suite",
+  "title": "Jennie Adams Example on Measurement 101",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Introduction"
+    },
+    {
+      "title": "Welcome"
+    },
+    {
+      "title": "Measurement at WMC"
+    },
+    {
+      "title": "Measurement Process"
+    },
+    {
+      "title": "Performance Dashboards"
+    },
+    {
+      "title": "Measurement Deep Dive (Analytics)"
+    },
+    {
+      "title": "Before You Go"
+    },
+    {
+      "title": "Before You Go"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5yqQ4qcT9YT",
+      "title": "Welcome",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5dbRmTtUnGr",
+      "title": "Course Navigation",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5pxSB226AcR",
+      "title": "Menu Logic (hidden)",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "5gwnJhRiNCr",
+      "title": "Menu - Rest of Walmart",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "5ZBZyOFmrXP",
+      "title": "Menu - Sales",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "5yXgqQ2PD3S",
+      "title": "Menu - Merchant",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "5YBAdcV66Ra",
+      "title": "Why are We Here?",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "69ycGt5KYXQ",
+      "title": "Who, What, When, and How",
+      "scene_index": "3.1"
+    },
+    {
+      "id": "6JYB6gb1m1j",
+      "title": "WMC Metrics",
+      "scene_index": "3.2"
+    },
+    {
+      "id": "5in24KeuVvy",
+      "title": "Measurement Insights 101",
+      "scene_index": "3.3"
+    },
+    {
+      "id": "681LShik5pK",
+      "title": "Campaign Reports",
+      "scene_index": "3.4"
+    },
+    {
+      "id": "6OaN3ozaEjm",
+      "title": "What are Data Sharing Guidelines?",
+      "scene_index": "3.5"
+    },
+    {
+      "id": "5jVIYomnizL",
+      "title": "Think About It: Introduction",
+      "scene_index": "3.6"
+    },
+    {
+      "id": "6gHIAwNFNXC",
+      "title": "Think About It: Question 1",
+      "scene_index": "3.7"
+    },
+    {
+      "id": "5rPmmTVHlqA",
+      "title": "Pre-Launch Process",
+      "scene_index": "4.1"
+    },
+    {
+      "id": "6epy0fGlEzM",
+      "title": "Pre-Launch Process",
+      "scene_index": "4.2"
+    },
+    {
+      "id": "6cMNJG715ue",
+      "title": "In-flight & Campaign End Process",
+      "scene_index": "4.3"
+    },
+    {
+      "id": "6akrFCNpxXR",
+      "title": "Setup Requirements",
+      "scene_index": "4.4"
+    },
+    {
+      "id": "5bqpsMQhweb",
+      "title": "Think About It: Question 2",
+      "scene_index": "4.5"
+    },
+    {
+      "id": "61vlaP1M4Ap",
+      "title": "Performance Dashboards",
+      "scene_index": "5.1"
+    },
+    {
+      "id": "6Ua11yin7vM",
+      "title": "Sponsored Products Dashboard Overview",
+      "scene_index": "5.2"
+    },
+    {
+      "id": "6nHjfhAagwU",
+      "title": "Display Performance Dashboard",
+      "scene_index": "5.3"
+    },
+    {
+      "id": "6NAZf1DQ5Ht",
+      "title": "Think About It: Question 3",
+      "scene_index": "5.4"
+    },
+    {
+      "id": "6c6IQMpnmOF",
+      "title": "Measurement Insights & Analysis",
+      "scene_index": "6.1"
+    },
+    {
+      "id": "6r9SbizpUBw",
+      "title": "Pulling Data/Reports",
+      "scene_index": "6.2"
+    },
+    {
+      "id": "5wLfME1MADg",
+      "title": "Creating Insights from Data",
+      "scene_index": "6.3"
+    },
+    {
+      "id": "5ko52XjTOTM",
+      "title": "Other Teams",
+      "scene_index": "6.4"
+    },
+    {
+      "id": "5yIR0ruUOHP",
+      "title": "Think About It: Question 4",
+      "scene_index": "6.5"
+    },
+    {
+      "id": "6drdKEfdJZI",
+      "title": "Before You Go",
+      "scene_index": "7.1"
+    },
+    {
+      "id": "6bLtS5JCMPJ",
+      "title": "Results",
+      "scene_index": "7.3"
+    },
+    {
+      "id": "6UnU46aRbE6",
+      "title": "Before You Go",
+      "scene_index": "8.1"
+    },
+    {
+      "id": "6Qiz5BdkisK",
+      "title": "Results",
+      "scene_index": "8.3"
+    },
+    {
+      "id": "5w8MFaiSsvU",
+      "title": "Question 1",
+      "scene_index": "Q1.1"
+    },
+    {
+      "id": "6KAOHPGQNUY",
+      "title": "Question 2",
+      "scene_index": "Q1.2"
+    },
+    {
+      "id": "5w8c58iua1c",
+      "title": "Question 3",
+      "scene_index": "Q1.3"
+    },
+    {
+      "id": "6mYY2tJBSbp",
+      "title": "Question 4",
+      "scene_index": "Q1.4"
+    },
+    {
+      "id": "6duEejzcfZD",
+      "title": "Question 5",
+      "scene_index": "Q1.5"
+    },
+    {
+      "id": "66Vx0vSFaR0",
+      "title": "Question 1",
+      "scene_index": "Q2.1"
+    },
+    {
+      "id": "6LpehIrZX1v",
+      "title": "Question 2",
+      "scene_index": "Q2.2"
+    },
+    {
+      "id": "5XN1IncY9V7",
+      "title": "Question 3",
+      "scene_index": "Q2.3"
+    },
+    {
+      "id": "6lnb86sk47c",
+      "title": "Question 4",
+      "scene_index": "Q2.4"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 523
+  },
+  "stage": {
+    "width": 720,
+    "height": 405
+  }
+}

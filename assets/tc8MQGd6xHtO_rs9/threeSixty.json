@@ -1,0 +1,27 @@
+{
+  "version": "3.78.30747.0",
+  "course_id": "68125OaJd6h",
+  "title": "Example of Slider reveal",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Slide-to-reveal"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6KrtbThYWuF",
+      "title": "Slider",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 791
+  },
+  "stage": {
+    "width": 960,
+    "height": 720
+  }
+}

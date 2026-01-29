@@ -1,0 +1,50 @@
+{
+  "version": "3.65.28121.0",
+  "course_id": "5s2jMxYSW24_course_id",
+  "title": "Accessible Drag and Drop Chat Interaction",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Accessible Drag and Drop Chat Interaction "
+    },
+    {
+      "title": "Accessibility"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6cqyoBAagk6",
+      "title": "Message Center",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6mDYTWd2E06",
+      "title": "Laura chat",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6jLxyIsA1sl",
+      "title": "Carlos chat",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6CEHUoBCZW3",
+      "title": "Emily chat",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "5myduqKBtTi",
+      "title": "Accessibility",
+      "scene_index": "2.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 635
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "version": "3.90.32893.0",
+  "course_id": "6Hk5vonAyPI_course_id",
+  "title": "Emergency  Policies and Procedures for Fleet Managers",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Introduction"
+    },
+    {
+      "title": "Mod 1: Utilizing Driver Emergency Resources"
+    },
+    {
+      "title": "Navigation"
+    },
+    {
+      "title": "Closing"
+    },
+    {
+      "title": "Mod 2: Maintenance Management Services Program "
+    },
+    {
+      "title": "Mod 3: Insurance and reporting an Accident"
+    },
+    {
+      "title": "Module 4 COVID"
+    },
+    {
+      "title": "Knowledge Check"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5Z4ggS69E1W",
+      "title": "WELCOME LAYOUT",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6JWV8KpgIrb",
+      "title": "Welcome",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6MtbAorJRf2",
+      "title": "Main Menu",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "5k9tA0YGwC9",
+      "title": "M1 Intro",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "5gQEarrUQ4n",
+      "title": "Driver Emergency Resources",
+      "scene_index": "2.2"
+    },
+    {
+      "id": "6Dg8AL4ogYt",
+      "title": "Driver Emergency Resources page 2",
+      "scene_index": "2.3"
+    },
+    {
+      "id": "6hhi9jZMBGy",
+      "title": "Roadside assistnce page",
+      "scene_index": "2.4"
+    },
+    {
+      "id": "6UF6Lw5ebOH",
+      "title": "Educate Drivers",
+      "scene_index": "2.5"
+    },
+    {
+      "id": "6ENrgdMvFku",
+      "title": "Emergency Resource Key Tag",
+      "scene_index": "2.6"
+    },
+    {
+      "id": "5YdqG6BcFT8",
+      "title": "M1 Summary",
+      "scene_index": "2.7"
+    },
+    {
+      "id": "69EAfjBTNiR",
+      "title": "Navigation",
+      "scene_index": "3.1"
+    },
+    {
+      "id": "6E0RJJRMRJy",
+      "title": "Contacts",
+      "scene_index": "4.1"
+    },
+    {
+      "id": "6aMt9PBS9Lv",
+      "title": "M2 Intro",
+      "scene_index": "5.1"
+    },
+    {
+      "id": "68MLAXzOZQS",
+      "title": "What is the Maintenance Management Services Program? ",
+      "scene_index": "5.2"
+    },
+    {
+      "id": "5mq4WBWlUer",
+      "title": "24/7/365",
+      "scene_index": "5.3"
+    },
+    {
+      "id": "5ZBtJHcLIFj",
+      "title": "Maintenance Management Services",
+      "scene_index": "5.4"
+    },
+    {
+      "id": "6lJkGUpslsg",
+      "title": "Repairs",
+      "scene_index": "5.5"
+    },
+    {
+      "id": "6ZlpXZOzHNz",
+      "title": "M2 Summary",
+      "scene_index": "5.6"
+    },
+    {
+      "id": "67wIvoq7pCJ",
+      "title": "Mod 3 Intro",
+      "scene_index": "6.1"
+    },
+    {
+      "id": "6E7zKS8DTbt",
+      "title": "Three options Mod 3",
+      "scene_index": "6.2"
+    },
+    {
+      "id": "5kkriCa1STk",
+      "title": "Mod 3: Wrap-up",
+      "scene_index": "6.3"
+    },
+    {
+      "id": "6i1kOmzBi9w",
+      "title": "Mod 4 Intro",
+      "scene_index": "7.1"
+    },
+    {
+      "id": "5prwkoD9sLF",
+      "title": "COVID Guidance",
+      "scene_index": "7.2"
+    },
+    {
+      "id": "5bQPrjrVb3o",
+      "title": "Wrap-Up Mod 4",
+      "scene_index": "7.3"
+    },
+    {
+      "id": "5aDds8F6eRC",
+      "title": "Knowledge Check",
+      "scene_index": "8.1"
+    },
+    {
+      "id": "6F8rQ0hZn9m",
+      "title": "Multiple Choice Question",
+      "scene_index": "8.2"
+    },
+    {
+      "id": "5nY7UUYt1Ot",
+      "title": "Multiple Select Question.",
+      "scene_index": "8.3"
+    },
+    {
+      "id": "6Ggbj6wKFoR",
+      "title": "True or False Question",
+      "scene_index": "8.4"
+    },
+    {
+      "id": "6UUspo7DggZ",
+      "title": "True or False Question",
+      "scene_index": "8.5"
+    },
+    {
+      "id": "5xGbwVTaSwM",
+      "title": "Multiple Select Question.",
+      "scene_index": "8.6"
+    },
+    {
+      "id": "6FR3b6c356A",
+      "title": "True or False Question",
+      "scene_index": "8.7"
+    },
+    {
+      "id": "5hu6BI2zUOL",
+      "title": "Knowledge Check Results",
+      "scene_index": "8.8"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1260,
+    "height": 681
+  },
+  "stage": {
+    "width": 1000,
+    "height": 563
+  }
+}
